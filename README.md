@@ -2,7 +2,7 @@
 
 Competition: `u-coral-puffin-64-5894-one-line-2027-20187d89` ($2, free, deadline Sun 6 Dec 2026 21:00 WIB).
 
-## The line (141 chars, within the 1–200 gate)
+## The line (136 chars, within the 1–200 gate)
 
 > In 2027 Bitcoin hits $1,000,000 and you own exactly none of it — you panic-sold at $42,000 in December, then FOMO'd back in at $900,000.
 
@@ -22,7 +22,7 @@ Competition: `u-coral-puffin-64-5894-one-line-2027-20187d89` ($2, free, deadline
 
 ## Verification
 
-- `main.ts` run twice via Node: byte-identical output, one line, 141 chars, UTF-8.
+- `main.ts` run twice via Node: byte-identical output, one line, 136 chars, UTF-8.
 - Kit's `grade-local`: not available — the scorer is not published in this kit,
   the same documented category as other text entries. Verified manually against
   the published gate (1–200 chars, non-whitespace).
